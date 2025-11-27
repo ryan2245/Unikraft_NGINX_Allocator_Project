@@ -1,0 +1,1 @@
+""strip -s /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/nginx_qemu-x86_64.dbg -o /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/nginx_qemu-x86_64 2>&1 | { grep -Ev "Empty loadable segment detected|section.*lma.*adjusted to.*" || true; }

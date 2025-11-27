@@ -1,0 +1,1 @@
+gawk --lint -f /home/ryandev/catalog/library/nginx/1.25/.unikraft/unikraft/lib/syscall_shim/syscall_gensyms.awk    -F '-'    /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/libsyscall_shim/provided_syscalls.in > /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/libsyscall_shim/syscall_gensyms.exportsyms.uk

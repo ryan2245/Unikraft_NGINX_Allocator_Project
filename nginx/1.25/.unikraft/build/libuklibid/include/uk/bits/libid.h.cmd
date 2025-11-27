@@ -1,0 +1,1 @@
+gawk --lint -f /home/ryandev/catalog/library/nginx/1.25/.unikraft/unikraft/lib/uklibid/libid.awk        /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/libuklibid/libraries.in > /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/libuklibid/include/uk/bits/libid.h

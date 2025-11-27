@@ -1,0 +1,1 @@
+gawk --lint -f /home/ryandev/catalog/library/nginx/1.25/.unikraft/unikraft/lib/syscall_shim/syscall_nrs2.awk        /home/ryandev/catalog/library/nginx/1.25/.unikraft/unikraft/lib/syscall_shim/arch/x86_64/syscall.h.in > /home/ryandev/catalog/library/nginx/1.25/.unikraft/build/libsyscall_shim/include/uk/bits/syscall_nrs2.h
